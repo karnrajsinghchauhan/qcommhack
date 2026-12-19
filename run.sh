@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# One brand, one week, the whole agent loop: detect -> route -> act (dry run) -> prove.
+# qcommhack: one brand, one week, the whole agent loop: detect -> route -> act (dry run) -> prove.
 # Simulated brand data. Needs python3.11+ and git.
 set -euo pipefail
 cd "$(dirname "$0")"
